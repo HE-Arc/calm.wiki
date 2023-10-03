@@ -2,8 +2,8 @@
 
 L'application devrait permettre l'authentification des utilisateurs avec différents rôles, notamment les locataires, les gestionnaires d'immeubles.
 
-Les locataires devraient pouvoir s'inscrire, se connecter et gérer leur profil.
-les gestionnaires d'immeubles devraient pouvoir ajouter des locataires aux organisations.
+Les locataires devraient pouvoir s'inscrire, se connecter, modifier et supprimer leur profil.
+Les gestionnaires d'immeubles devraient pouvoir ajouter des locataires aux organisations.
 
 # Gestion des réservations
 
