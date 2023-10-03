@@ -13,9 +13,10 @@
 ### Objectifs secondaires
 
 - Génération d'un QR code / lien pour rejoindre une organisation 
-- Ajout de contraintes (nb de réservation possible limité)
+- Ajout de contraintes (nb de réservation possible limité, récurrences possibles ou non, ...)
 - Affichage de l'état de la machine (e.g. si HS)
 - Envoi de demande de changement d'une réservation existante à l'autre locataire
+- Réservations récurrentes
 
 ### Objectifs tertiaires 
 
