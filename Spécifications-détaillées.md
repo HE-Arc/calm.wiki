@@ -1,28 +1,26 @@
 # Gestion utilisateurs
 
-## Type d'utilisateur
-un utilisateur peut avoir des accès différents à l'application selon son niveau d’habilité.
-- locataire
-- propriétaire
+L'application devrait permettre l'authentification des utilisateurs avec différents rôles, notamment les locataires, les gestionnaires d'immeubles.
 
-Un locataire d'un appartement peut crée,visualiser,supprimer son compte utilisateur à toute instant. Fait partie d'une organisation
-
-Un propriétaire peut crée,visualiser,supprimer des organisations.
+Les locataires devraient pouvoir s'inscrire, se connecter et gérer leur profil.
+les gestionnaires d'immeubles devraient pouvoir ajouter des locataires aux organisations.
 
 # Gestion des réservations
-un locataire peut crée de nouvelles réservations, visualiser ses réservations, les détails de ses réservations et les supprimer.
 
+Les locataires devraient pouvoir réserver une machine à laver pour une plage horaire spécifique.
 
-Les réservations de machines son crées a partir d'un calendrier. 
-Il peut supprimer ses réservations
+Les réservations devraient être limitées en fonction des machines disponibles dans la buanderie et de la plage horaire.
 
-Portail administrateur pour les propriétaires
+# Portail administrateur pour les propriétaires
 
+## Gestion organisation
 
-Génération d'un QR code / lien pour rejoindre une organisation
-Ajout de contraintes (nb de réservation possible limité, récurrences possibles ou non, ...)
-Affichage de l'état de la machine (e.g. si HS)
-Envoi de demande de changement d'une réservation existante à l'autre locataire
-Réservations récurrentes
-[Objectifs tertiaires](https://github.com/HE-Arc/calm/wiki/Cahier-des-charges#objectifs-tertiaires)
-Gestion de la monétique
+Un gestionnaires d'immeubles peut crée,visualiser,supprimer des organisations.
+
+## Gestion des Buanderies
+
+Chaque organisation devrait avoir au moins une buanderie.
+
+Les gestionnaires d'immeubles devraient pouvoir ajouter, modifier et supprimer des buanderies.
+
+Chaque buanderie devrait avoir une liste de machines (machine à laver, sèche linge) disponibles.
