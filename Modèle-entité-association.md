@@ -1,1 +1,1 @@
-Le schéma entité-association est visualisable à l'aide de [ce lien](https://lucid.app/lucidchart/e54ddf75-0393-4569-99ef-ea88707966f5/edit?viewport_loc=15%2C736%2C1069%2C727%2C0_0&invitationId=inv_7ba7f72f-1647-486e-9925-ae7a11fc2e13). 
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embedded/e54ddf75-0393-4569-99ef-ea88707966f5" id="jV4ByociWDOX"></iframe></div>
