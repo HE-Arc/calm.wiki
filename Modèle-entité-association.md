@@ -1,1 +1,1 @@
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embedded/e54ddf75-0393-4569-99ef-ea88707966f5" id="jV4ByociWDOX"></iframe></div>
+https://lucid.app/documents/embedded/e54ddf75-0393-4569-99ef-ea88707966f5
