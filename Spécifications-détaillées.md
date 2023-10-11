@@ -1,7 +1,5 @@
 # Objectifs primaires
 
-> Ces objectifs sont primordiaux et doivent être intégrés tout au long du processus de développement du projet.
-
 ## Gestion utilisateurs
 
 L'application doit permettre l'authentification des utilisateurs avec différents rôles, incluant les locataires et les administrateurs (gestionnaires d'immeubles).
