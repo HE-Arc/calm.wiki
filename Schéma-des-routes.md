@@ -20,7 +20,7 @@
 |----------------------|--------------------------------------------------------------|
 | Description          | Page d’accueil du site. Affichage de la description de l’application.  |
 | Conditions           | Aucune.                                                      |
-| Actions possibles    | - Connexion => `GET /login`  **uniquement si non connecté**<br> - Inscription => `GET /register`  |
+| Actions possibles    | - Connexion => `GET /login`  **uniquement si non connecté**<br> - Inscription => `GET /register`**uniquement si non connecté**<br> - Accéder à l'app => `GET /` **uniquement si connecté**  |
 | Paramètres vues      | Aucun.                                                       |
 | Redirection si échec | N/A                                                          |
 ## Authentification
