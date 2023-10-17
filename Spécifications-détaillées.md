@@ -10,6 +10,7 @@ Elle permet l’enregistrement en fournissant les informations suivantes :
 - Nom 
 - Adresse e-mail valide
 - mot de passe sécurisé 
+
 Un code d’activation est envoyé par e-mail afin d’en vérifier sa validité. Certaines fonctionnalités de l’application ne sont disponibles qu’aux utilisateurs vérifiés. 
 
 ## Gestion du profil 
