@@ -18,7 +18,8 @@ Un code d’activation est envoyé par e-mail afin d’en vérifier sa validité
 Sur la page de gestion du profil, il est possible de modifier les informations suivantes : 
 - Nom
 - Adresse e-mail (à faire valider après modification)
-- Nom d’utilisateur 
+- Mot de passe
+
 Il est également possible de supprimer définitivement le compte, moyennant la confirmation du mot de passe. 
 
 # Portail administrateur 
