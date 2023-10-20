@@ -2,7 +2,7 @@
 
 ## Connexion
 
-L’application permet l’authentification des utilisateurs enregistrés, à l’aide du nom d’utilisateur **ou** de l’e-mail, ainsi que du mot de passe. 
+L’application permet l’authentification des utilisateurs enregistrés, à l’aide de l’e-mail, ainsi que du mot de passe. 
 
 ## Inscription
 
