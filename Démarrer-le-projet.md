@@ -16,9 +16,14 @@ Pour notre projet, nous avons utilisé Tailwind avec Flowbite.
 Pour l'installation : [Documentation flowbite](https://flowbite.com/docs/getting-started/laravel/)
 
 # Lancer le projet
-> **ℹ️ Important**
+> ℹ️**Important**
 >
 > **Il est nécessaire de démarrer le serveur laravel et le serveur vite lors du développement.**
+
+> ⚠️**Attention**
+>
+> Il faut entrer la commande `npm install` la première fois qu'on récupère le projet afin d'installer toutes les dépendances.
+> Et il faut également entrer cette commande lorsque de nouveaux packages sont ajoutés
 
 Si vous travailler sur un poste local avec xampp, par exemple, il faut démarrer le service `apache` et `mysql`
 
