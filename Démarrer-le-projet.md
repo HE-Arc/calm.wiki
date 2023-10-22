@@ -20,7 +20,7 @@ Pour l'installation : [Documentation flowbite](https://flowbite.com/docs/getting
 >
 > **Il est nécessaire de démarrer le serveur laravel et le serveur vite lors du développement.**
 
-> ⚠️**Attention**
+> **⚠️Attention**
 >
 > Il faut entrer la commande `npm install` la première fois qu'on récupère le projet afin d'installer toutes les dépendances.
 > Et il faut également entrer cette commande lorsque de nouveaux packages sont ajoutés
