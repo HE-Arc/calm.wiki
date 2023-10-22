@@ -1,0 +1,50 @@
+# Clone du repository
+Pour cloner le repository, il faut entrer la commande suivante:
+> En HTTP
+```bash
+git clone https://github.com/HE-Arc/calm.git
+```
+
+> En SSH
+```bash
+git@github.com:HE-Arc/calm.git
+```
+
+# Installation
+## Tailwind
+Pour notre projet, nous avons utilisé Tailwind avec Flowbite.
+Pour l'installation : [Documentation flowbite](https://flowbite.com/docs/getting-started/laravel/)
+
+# Lancer le projet
+> **ℹ️ Important**
+>
+> **Il est nécessaire de démarrer le serveur laravel et le serveur vite lors du développement.**
+
+Si vous travailler sur un poste local avec xampp, par exemple, il faut démarrer le service `apache` et `mysql`
+
+Pour entrer les différentes commandes, il faut se trouver dans le dossier `~/calm/calm-server/`
+
+Démarrer le serveur Laravel
+```bash
+php artisan serve
+```
+
+Démarrer vite version développement. 
+```bash
+npm run dev
+```
+
+# Test du développement sur un smartphone
+Si vous souhaitez tester sur votre téléphone portable, il faut suivre les étapes suivantes:
+1. Votre host (par exemple l'ordinateur sur lequel vous développez) et votre smartphone doivent être sur le même réseau
+2. Récupérer l'adresse IP de votre poste
+3. Arrêter le serveur vite s'il avait été lancé auparavant
+4. Build le projet
+```bash
+npm run build
+```
+5. Démarrer le serveur Laravel avec un 
+```bash
+php artisan serve --host=<address ip> --port=<port>
+```
+6. Depuis le smartphone, ouvrir un navigateur et entrer `<adresse ip>:<port>`
