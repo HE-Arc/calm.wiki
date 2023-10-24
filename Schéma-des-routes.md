@@ -223,9 +223,8 @@ Le champ `severity` permet de spécifier la *sévérité* du message. Cela perme
   [
     [
       "id" => "<id>",
-      "date" => "YYY-MM-DD",
-      "start" => "HH:MM",
-      "stop" => "HH:MM",
+      "start" => "<timestamp>",
+      "stop" => "<timestamp>",
       "duration" => "<duration minutes>",
       "organisation" => "<organisation name>",
       "laundry" => "<laundry name>",
