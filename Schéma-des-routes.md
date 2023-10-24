@@ -243,29 +243,50 @@ Le champ `severity` permet de spécifier la *sévérité* du message. Cela perme
 ]
 ```
 
-
-
 ### Affichage des détails d'une réservation
 
-|      |      |
-| ---- | ---- |
-|      |      |
-|      |      |
-|      |      |
-|      |      |
-|      |      |
+| GET                  | `/reservations/{id}`                                         |
+| -------------------- | ------------------------------------------------------------ |
+| Description          | Affichage des détails d'une réservation                      |
+| Conditions           | - Être connecté<br>- Identifiant valide<br>- Réservation appartient à l'utilisateur |
+| Paramètres vue       | voir ci-dessous                                              |
+| Actions possibles    | - Supprimer la réservation => `DELETE /reservations/{id}`<br>- Signaler un problème sur la machine => `GET /reports/create` |
+| Redirection si échec | - `GET /login` si pas connecté<br>- `404 not found` dans les autres cas |
+
+#### Paramètres vue
+
+```php
+[
+  "id" => "<reservation ID>",
+  "start" => "<timestamp>",
+  "stop" => "<timestamp>",
+  "machine" => 
+  [
+    "id" => "<machine id>",
+    "name" => "<machine name>"
+  ],
+  "laundry" => 
+  [
+    "id" => "<laundry id>",
+    "name" => "<laundry name>"
+  ],
+  "organisation" => 
+  [
+    "id" => "<organisation id>",
+    "name" => "<organisation name>"
+  ]
+]
+```
 
 ### Suppression d'une réservation
 
-|      |      |
-| ---- | ---- |
-|      |      |
-|      |      |
-|      |      |
-|      |      |
-|      |      |
-
-
+| DELETE                  | `/reservations/{id}`                                         |
+| ----------------------- | ------------------------------------------------------------ |
+| Description             | Suppression d'une réservation.                               |
+| Conditions              | - Être connecté<br>- Identifiant valide<br>- Réservation appartenant à l'utilisateur<br>- Réservation ne se situant pas dans le passé |
+| Paramètres              | Aucun.                                                       |
+| Redirection si réussite | `GET /reservations`                                          |
+| Redirection si échec    | - `GET /login` si pas connecté<br>- `GET /reservations/{id}` si réservation se situe dans le passé<br>- `GET /reservations` dans les autres cas. |
 
 ### Recherche d'une disponibilité (vue)
 
@@ -347,8 +368,8 @@ Le champ `severity` permet de spécifier la *sévérité* du message. Cela perme
       "id" => "<id>",
       "machine" => "<machine name>",
       "description" => "<machine description>",
-      "start" => "HH:MM",
-      "end" => "HH:MM",
+      "start" => "<timestamp>",
+      "end" => "<timestamp>",
     ],
     [
       <another reservation proposition>...
