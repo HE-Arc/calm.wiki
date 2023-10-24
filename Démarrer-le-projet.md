@@ -53,3 +53,13 @@ npm run build
 php artisan serve --host=<address ip> --port=<port>
 ```
 6. Depuis le smartphone, ouvrir un navigateur et entrer `<adresse ip>:<port>`
+
+# Utiliser Docker
+
+Lancer la commande suivante depuis le dossier contenant le projet : 
+
+```bash
+docker compose up -d
+```
+
+Après le build des images, les containers vont se lancer automatiquement. L'application est accessible sous [](http://localhost:8000). 
