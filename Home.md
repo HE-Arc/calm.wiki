@@ -12,4 +12,4 @@ Welcome to the calm wiki!
 
 # Documentations
 - [Démarrer le projet](Démarrer-le-projet)
-- [Schéma-des-routes](Schéma-des-routes)
+- [Schéma des routes](Schéma-des-routes)
