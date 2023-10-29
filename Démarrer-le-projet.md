@@ -10,6 +10,8 @@ git clone https://github.com/HE-Arc/calm.git
 git@github.com:HE-Arc/calm.git
 ```
 
+Si vous utilisez Docker, passer directement [Utiliser Docker](https://github.com/HE-Arc/calm/wiki/D%C3%A9marrer-le-projet#utiliser-docker)
+
 # Installation
 ## Tailwind
 Pour notre projet, nous avons utilisé Tailwind avec Flowbite.
