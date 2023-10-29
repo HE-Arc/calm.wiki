@@ -29,6 +29,23 @@ Si vous travailler sur un poste local avec xampp, par exemple, il faut démarrer
 
 Pour entrer les différentes commandes, il faut se trouver dans le dossier `~/calm/calm-server/`
 
+Installez les dépendances et mettez le projet Laravel en place.
+```bash
+composer install
+```
+
+```bash
+php artisan key:generate
+```
+
+```bash
+php artisan migrate
+```
+
+```bash
+php artisan db:seed
+```
+
 Démarrer le serveur Laravel
 ```bash
 php artisan serve
