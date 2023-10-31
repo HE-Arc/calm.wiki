@@ -9,6 +9,7 @@ Welcome to the calm wiki!
 - [Maquettes](Maquettes)
 
 # Réalisation
+- [Rendu intermédiare](Rendu-intermédiare)
 
 # Documentations
 - [Démarrer le projet](Démarrer-le-projet)
