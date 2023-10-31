@@ -25,5 +25,8 @@ Ensuite, il faut compléter le formulaire pour rechercher une disponibilité. Pu
 
 Normalement, le détail de la réservation apparaît et en cliquant sur la croix en haut à droite, on voit apparaître la nouvelle réservation en haut de la liste (si elle est plus récente que les réservations précédentes).
 
+# Respect des conventions et des bonnes pratiques / Respect du pattern MVC
+[Code source de l'application](https://github.com/HE-Arc/calm)
+
 # Déploiement de l'application en local
 Pour récupérer le projet en local, vous pouvez suivre la documentation suivante : [Démarrer le projet](https://github.com/HE-Arc/calm/wiki/D%C3%A9marrer-le-projet)
