@@ -2,6 +2,7 @@
 
 - [x] Connexion
 - [ ] Option "remember me"
+- [ ] Option *admin* au moment de créer le compte
 - [x] Déconnexion
 - [x] Inscription
 - [x] Suppression
