@@ -10,7 +10,7 @@
   - [x] username
   - [x] mot de passe
   - [x] e-mail
-- [ ] Vérification de la validité de l'e-mail
+- [ ] Vérification de la validité de l'e-mail 
   - [ ] Créer e-mail pour CALM 
   - [ ] Envois de e-mails 
   - [ ] Blocages des fonctionnalités critiques aux compte non-activés
@@ -24,7 +24,7 @@
 
 # Portail administrateurs
 
-## Invitations
+## Invitations *
 
 - [ ] Inviter par e-mail
 - [ ] Lien d'invitation public
@@ -44,7 +44,7 @@
 - [x] Modifier (nom, description)
 - [x] Supprimer
 
-## Gestion machines
+## Gestion machines *
 
 - [ ] Lister
 - [ ] Afficher les réservations
