@@ -46,12 +46,12 @@
 
 ## Gestion machines *
 
-- [ ] Lister
-- [ ] Afficher les réservations
-- [ ] Créer (ajouter à une buanderie)
-- [ ] Modifier (type, nom, description)
-- [ ] Supprimer
-- [ ] Déplacer (d'une buanderie à une autre, dans la même organisation)
+- [x] Lister
+- [x] Afficher les réservations
+- [x] Créer (ajouter à une buanderie)
+- [x] Modifier (type, nom, description)
+- [x] Supprimer
+- [x] Déplacer (d'une buanderie à une autre, dans la même organisation)
 
 ## Gestion membres
 
