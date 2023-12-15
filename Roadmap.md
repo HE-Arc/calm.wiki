@@ -1,8 +1,8 @@
 # Compte
 
 - [x] Connexion
-- [ ] Option "remember me"
-- [ ] Option *admin* au moment de créer le compte
+- [x] Option "remember me"
+- [x] Option *admin* au moment de créer le compte
 - [x] Déconnexion
 - [x] Inscription
 - [x] Suppression
