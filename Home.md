@@ -7,7 +7,6 @@ Welcome to the calm wiki!
 
 # Conception
 - [Maquettes](Maquettes)
-- [Schéma des routes](Schéma-des-routes)
 
 # Réalisation
 - [Rendu intermédiare](Rendu-intermédiare)
