@@ -26,7 +26,7 @@
 
 ## Invitations *
 
-- [ ] Inviter par e-mail
+- [X] Inviter par e-mail
 - [ ] Lien d'invitation public
 - [ ] Lien d'invitation unique
 
@@ -57,5 +57,5 @@
 
 - [x] lister
 - [x] supprimer
-- [ ] voir les détails 
-  - [ ] réservations
+- [X] voir les détails 
+  - [X] réservations
