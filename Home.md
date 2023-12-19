@@ -7,7 +7,7 @@ Welcome to the calm wiki!
 
 # Conception
 - [Maquettes](Maquettes)
-- [Modèle de base de données]()
+- [Modèle de base de données](https://github.com/HE-Arc/calm/wiki/Modèles-de-données)
 
 # Réalisation
 - [Rendu intermédiare](https://github.com/HE-Arc/calm/wiki/Rendu-interm%C3%A9diaire)
