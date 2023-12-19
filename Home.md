@@ -9,7 +9,7 @@ Welcome to the calm wiki!
 - [Maquettes](Maquettes)
 
 # Réalisation
-- [Rendu intermédiare](Rendu-intermédiare)
+- [Rendu intermédiare](https://github.com/HE-Arc/calm/wiki/Rendu-interm%C3%A9diaire)
 
 # Documentations
 - [Démarrer le projet](Démarrer-le-projet)
